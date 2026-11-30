@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102344">
+  <meta name="description" content="Confira os serviços, preços e duração da Voss Barbearia e solicite seu agendamento pelo WhatsApp.">
+  <title>Voss Barbearia | Catálogo de serviços</title>
+  <link rel="stylesheet" href="assets/css/catalogo.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="brand" aria-label="Voss Barbearia">VOSS<small>BARBEARIA</small></div>
+    <span class="header-label">Catálogo de serviços</span>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <h1 id="hero-title">Seu estilo começa aqui.</h1>
+    <p>Escolha seus serviços e solicite seu agendamento.</p>
+  </section>
+
+  <main>
+    <div class="tools">
+      <input id="search" type="search" placeholder="Pesquisar serviço..." aria-label="Pesquisar serviço">
+      <select id="sort" aria-label="Ordenar serviços">
+        <option value="name">Nome A-Z</option>
+        <option value="price">Menor preço</option>
+        <option value="duration">Menor duração</option>
+      </select>
+    </div>
+
+    <nav class="filters" id="filters" aria-label="Filtrar por categoria">
+      <button type="button" class="active" data-category="Todos" aria-pressed="true">Todos</button>
+      <button type="button" data-category="Cabelo" aria-pressed="false">Cabelo</button>
+      <button type="button" data-category="Barba" aria-pressed="false">Barba</button>
+      <button type="button" data-category="Estética" aria-pressed="false">Estética</button>
+    </nav>
+
+    <section class="grid" id="services" aria-label="Serviços disponíveis" aria-live="polite"></section>
+
+    <section class="summary" aria-label="Resumo dos serviços selecionados">
+      <div class="summary-info">
+        <strong class="summary-count" id="count">0 serviços selecionados</strong>
+        <span class="price" id="total">R$ 0,00</span>
+        <span class="duration" id="time">Tempo estimado: 0 min</span>
+      </div>
+      <button class="whatsapp" id="schedule" type="button">Solicitar pelo WhatsApp</button>
+    </section>
+    <p class="notice" id="notice" role="status" aria-live="polite"></p>
+  </main>
+
+  <footer>VOSS BARBEARIA · Seu estilo, nossa especialidade.</footer>
+
+  <script src="assets/js/catalogo.js"></script>
+</body>
+
+</html>
